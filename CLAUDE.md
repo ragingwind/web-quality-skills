@@ -12,12 +12,7 @@ Web Quality Skills is a collection of Agent Skills for optimizing web projects b
 
 | Skill | Location | Triggers |
 |-------|----------|----------|
-| web-quality-audit | `skills/web-quality-audit/` | "audit", "quality review", "lighthouse" |
-| performance | `skills/performance/` | "speed up", "optimize", "load time" |
-| core-web-vitals | `skills/core-web-vitals/` | "LCP", "INP", "CLS", "Core Web Vitals" |
-| accessibility | `skills/accessibility/` | "a11y", "WCAG", "accessible" |
-| seo | `skills/seo/` | "SEO", "meta tags", "search" |
-| best-practices | `skills/best-practices/` | "security", "best practices", "modern" |
+| web-quality-skill | `skills/web-quality-skill/` | "audit", "quality review", "lighthouse", "performance", "accessibility", "SEO", "best practices", "Core Web Vitals" |
 
 ### Key thresholds
 
@@ -39,18 +34,11 @@ Web Quality Skills is a collection of Agent Skills for optimizing web projects b
 
 ## Common tasks
 
-### Adding a new skill
-
-1. Create directory: `skills/{skill-name}/`
-2. Create `SKILL.md` with YAML frontmatter
-3. Add optional `scripts/`, `references/`, `assets/`
-4. Update `README.md` skills table
-
 ### Updating guidelines
 
-1. Edit relevant `SKILL.md` file
-2. Keep under 500 lines
-3. Move detailed content to `references/`
+1. Edit `skills/web-quality-skill/SKILL.md` for the main audit index
+2. Edit files in `skills/web-quality-skill/skills/` for specific areas
+3. Keep individual files under 500 lines
 4. Update version in frontmatter
 
 ### Running tests

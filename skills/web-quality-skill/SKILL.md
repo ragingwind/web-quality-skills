@@ -1,6 +1,6 @@
 ---
-name: web-quality-audit
-description: Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to "audit my site", "review web quality", "run lighthouse audit", "check page quality", or "optimize my website".
+name: web-quality-skill
+description: Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to "audit my site", "quality review", "lighthouse audit", "check page quality", "optimize my website", "speed up my site", "optimize performance", "reduce load time", "improve Core Web Vitals", "fix LCP", "reduce CLS", "optimize INP", "improve accessibility", "a11y audit", "WCAG compliance", "improve SEO", "fix meta tags", "apply best practices", "security audit", or "code quality review".
 license: MIT
 metadata:
   author: web-quality-skills
@@ -163,8 +163,8 @@ When performing an audit, structure findings as:
 ## References
 
 For detailed guidelines on specific areas:
-- [Performance Optimization](../performance/SKILL.md)
-- [Core Web Vitals](../core-web-vitals/SKILL.md)
-- [Accessibility](../accessibility/SKILL.md)
-- [SEO](../seo/SKILL.md)
-- [Best Practices](../best-practices/SKILL.md)
+- [Performance Optimization](skills/performance.md)
+- [Core Web Vitals](skills/core-web-vitals.md)
+- [Accessibility](skills/accessibility.md)
+- [SEO](skills/seo.md)
+- [Best Practices](skills/best-practices.md)

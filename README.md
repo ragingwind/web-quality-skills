@@ -18,12 +18,7 @@ While interface guidelines tell you *what* to build, Web Quality Skills tell you
 
 | Skill | Description | Use when |
 |-------|-------------|----------|
-| **[web-quality-audit](#web-quality-audit)** | Comprehensive quality review across all categories | "Audit my site", "Review this for quality", "Check web quality" |
-| **[performance](#performance)** | Loading speed, runtime efficiency, resource optimization | "Optimize performance", "Speed up my site", "Fix slow loading" |
-| **[core-web-vitals](#core-web-vitals)** | LCP, INP, CLS specific optimizations | "Improve Core Web Vitals", "Fix LCP", "Reduce CLS" |
-| **[accessibility](#accessibility)** | WCAG compliance, screen reader support, keyboard navigation | "Improve accessibility", "WCAG audit", "a11y review" |
-| **[seo](#seo)** | Search engine optimization, crawlability, structured data | "Optimize for SEO", "Improve search ranking", "Fix meta tags" |
-| **[best-practices](#best-practices)** | Security, modern APIs, code quality patterns | "Apply best practices", "Security audit", "Code quality review" |
+| **[web-quality-skill](#web-quality-skill)** | Comprehensive quality review covering performance, accessibility, SEO, and best practices | "Audit my site", "Optimize performance", "Improve accessibility", "Fix SEO", "Security audit" |
 
 ## Quick start
 
@@ -73,81 +68,25 @@ Make this SEO-ready
 
 ## Skill details
 
-### web-quality-audit
+### web-quality-skill
 
-The comprehensive skill that orchestrates all other skills. Use this for full-site audits or when you're unsure which specific area needs attention.
+A single comprehensive skill covering all web quality areas. The main `SKILL.md` provides an audit overview, with detailed references for each area.
 
-**Trigger phrases:** "audit my site", "quality review", "lighthouse audit", "check web quality"
+**Trigger phrases:** "audit my site", "quality review", "lighthouse audit", "optimize performance", "speed up", "Core Web Vitals", "LCP", "INP", "CLS", "accessibility", "a11y", "WCAG", "SEO", "meta tags", "best practices", "security audit"
 
 **What it checks:**
-- All Core Web Vitals metrics
+- All Core Web Vitals metrics (LCP, INP, CLS)
 - 50+ performance patterns
-- 40+ accessibility rules
+- 40+ accessibility rules (WCAG 2.1)
 - 30+ SEO requirements
 - 20+ security/best practice patterns
 
-### performance
-
-Deep-dive into loading and runtime performance optimization.
-
-**Trigger phrases:** "speed up", "optimize performance", "reduce load time", "fix slow"
-
-**Key optimizations:**
-- Critical rendering path
-- JavaScript bundling and code splitting
-- Image optimization (formats, sizing, lazy loading)
-- Font loading strategies
-- Caching and preloading
-- Server response optimization
-
-### core-web-vitals
-
-Specialized skill for the three Core Web Vitals that affect Google Search ranking.
-
-**Trigger phrases:** "Core Web Vitals", "LCP", "INP", "CLS", "page experience"
-
-**Metrics covered:**
-- **LCP** (Largest Contentful Paint) < 2.5s
-- **INP** (Interaction to Next Paint) < 200ms
-- **CLS** (Cumulative Layout Shift) < 0.1
-
-### accessibility
-
-Comprehensive accessibility audit following WCAG 2.1 guidelines.
-
-**Trigger phrases:** "accessibility", "a11y", "WCAG", "screen reader", "keyboard navigation"
-
-**Categories:**
-- Perceivable (text alternatives, captions, contrast)
-- Operable (keyboard, timing, seizures, navigation)
-- Understandable (readable, predictable, input assistance)
-- Robust (compatible with assistive technologies)
-
-### seo
-
-Search engine optimization for better visibility and ranking.
-
-**Trigger phrases:** "SEO", "search optimization", "meta tags", "structured data", "sitemap"
-
-**What it covers:**
-- Technical SEO (crawlability, indexability)
-- On-page SEO (meta tags, headings, content structure)
-- Structured data (JSON-LD, schema.org)
-- Mobile-friendliness
-- Performance signals
-
-### best-practices
-
-Modern web development standards and security practices.
-
-**Trigger phrases:** "best practices", "security audit", "modern standards", "code quality"
-
-**Areas covered:**
-- HTTPS and security headers
-- Modern JavaScript APIs
-- Browser compatibility
-- Error handling
-- Console cleanliness
+**Reference guides:**
+- `skills/performance.md` — Loading speed, runtime efficiency, resource optimization
+- `skills/core-web-vitals.md` — LCP, INP, CLS specific optimizations
+- `skills/accessibility.md` — WCAG compliance, screen reader support, keyboard navigation
+- `skills/seo.md` — Search engine optimization, crawlability, structured data
+- `skills/best-practices.md` — Security, modern APIs, code quality patterns
 
 ## Thresholds reference
 
@@ -194,8 +133,8 @@ These skills are framework-agnostic, but some common patterns:
 Contributions welcome! Please follow the [Agent Skills specification](https://agentskills.io/specification).
 
 1. Fork the repository
-2. Create your skill in `skills/{skill-name}/SKILL.md`
-3. Keep SKILL.md under 500 lines (use `references/` for details)
+2. Edit `skills/web-quality-skill/SKILL.md` or files in `skills/`
+3. Keep individual files under 500 lines
 4. Include practical examples and patterns
 5. Submit a pull request
 

@@ -14,30 +14,18 @@ web-quality-skills/
 ├── AGENTS.md                    # This file
 ├── LICENSE                      # MIT License
 └── skills/
-    ├── web-quality-audit/       # Comprehensive audit skill
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    ├── performance/             # Performance optimization
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    ├── accessibility/           # Accessibility guidelines
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    ├── seo/                     # SEO best practices
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    ├── best-practices/          # General best practices
-    │   ├── SKILL.md
-    │   ├── scripts/
-    │   └── references/
-    └── core-web-vitals/         # CWV-specific optimization
-        ├── SKILL.md
+    └── web-quality-skill/       # Comprehensive web quality skill
+        ├── SKILL.md             # Index covering all audit categories
         ├── scripts/
-        └── references/
+        │   └── analyze.sh       # HTML quality analysis script
+        └── skills/
+            ├── performance.md       # Performance optimization
+            ├── core-web-vitals.md   # LCP, INP, CLS optimization
+            ├── accessibility.md     # WCAG 2.1 guidelines
+            ├── seo.md              # Search engine optimization
+            ├── best-practices.md    # Security & modern standards
+            ├── WCAG.md             # WCAG success criteria reference
+            └── LCP.md             # LCP optimization reference
 ```
 
 ## Skill format

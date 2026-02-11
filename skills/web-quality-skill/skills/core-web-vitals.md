@@ -1,12 +1,3 @@
----
-name: core-web-vitals
-description: Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core Web Vitals", "fix LCP", "reduce CLS", "optimize INP", "page experience optimization", or "fix layout shifts".
-license: MIT
-metadata:
-  author: web-quality-skills
-  version: "1.0"
----
-
 # Core Web Vitals optimization
 
 Targeted optimization for the three Core Web Vitals metrics that affect Google Search ranking and user experience.
@@ -45,7 +36,7 @@ Fix: CDN, caching, optimized backend, edge rendering
 
 <!-- ✅ Critical CSS inlined, rest deferred -->
 <style>/* Critical above-fold CSS */</style>
-<link rel="preload" href="/styles.css" as="style" 
+<link rel="preload" href="/styles.css" as="style"
       onload="this.onload=null;this.rel='stylesheet'">
 ```
 
@@ -128,7 +119,7 @@ async function processLargeArray(items) {
   for (let i = 0; i < items.length; i += CHUNK_SIZE) {
     const chunk = items.slice(i, i + CHUNK_SIZE);
     chunk.forEach(item => expensiveOperation(item));
-    
+
     // Yield to main thread
     await new Promise(r => setTimeout(r, 0));
     // Or use scheduler.yield() when available
@@ -152,13 +143,13 @@ button.addEventListener('click', () => {
 button.addEventListener('click', () => {
   // Immediate visual feedback
   button.classList.add('loading');
-  
+
   // Defer non-critical work
   requestAnimationFrame(() => {
     const result = calculateComplexThing();
     updateUI(result);
   });
-  
+
   // Use requestIdleCallback for analytics
   requestIdleCallback(() => trackEvent('click'));
 });
@@ -268,7 +259,7 @@ CLS measures unexpected layout shifts. A shift occurs when a visible element cha
 
 <!-- ✅ Or use aspect-ratio container -->
 <div style="aspect-ratio: 16/9;">
-  <iframe src="https://youtube.com/embed/..." 
+  <iframe src="https://youtube.com/embed/..."
           style="width: 100%; height: 100%;"></iframe>
 </div>
 ```
@@ -438,4 +429,5 @@ startTransition(() => setExpensiveState(newValue));
 - [web.dev LCP](https://web.dev/articles/lcp)
 - [web.dev INP](https://web.dev/articles/inp)
 - [web.dev CLS](https://web.dev/articles/cls)
-- [Performance skill](../performance/SKILL.md)
+- [Performance](performance.md)
+- [LCP optimization reference](LCP.md)
